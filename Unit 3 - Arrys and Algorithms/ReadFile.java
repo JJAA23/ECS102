@@ -1,5 +1,3 @@
-package MarketFolder;
-
 import java.io.*;
 import java.util.*;
 

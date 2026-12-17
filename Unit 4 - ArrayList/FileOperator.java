@@ -10,10 +10,10 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class FileOperator {
-    private File myFile;
-    private Scanner fileReader;
+    private static File myFile;
+    private static Scanner fileReader;
 
-    public ArrayList<String> getStringData(String filename) {
+    public static ArrayList<String> getStringData(String filename) {
         ArrayList<String> list = new ArrayList<String>();
 
         try {
@@ -30,6 +30,3 @@ public class FileOperator {
         return list;
     }
 }
-
-
-
